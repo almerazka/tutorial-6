@@ -11,7 +11,7 @@
 [ext_resource type="Texture2D" uid="uid://c18n2ocefhaci" path="res://assets/kenney_platformerpack/PNG/Tiles/lavaTop_high.png" id="9_0jmjk"]
 [ext_resource type="PackedScene" uid="uid://cldk2bf7e0v8m" path="res://scenes/Enemy.tscn" id="10_v8268"]
 [ext_resource type="PackedScene" uid="uid://751ou282p0pr" path="res://scenes/LifeCounter.tscn" id="11_rcugv"]
-[ext_resource type="PackedScene" uid="uid://iihxrlg56kba" path="res://scenes/ButtonMenu.tscn" id="12_3aekd"]
+[ext_resource type="PackedScene" uid="uid://iihxrlg56kba" path="res://scenes/PauseMenu.tscn" id="12_3aekd"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_bwv4p"]
 texture = ExtResource("3_v8268")
@@ -178,8 +178,4 @@ offset_top = 8.0
 offset_right = 52.0
 offset_bottom = 62.0
 
-[node name="ButtonMenu" parent="CanvasLayer" unique_id=1520903516 instance=ExtResource("12_3aekd")]
-offset_left = 1043.0
-offset_top = 17.0
-offset_right = 1262.0
-offset_bottom = 62.0
+[node name="PauseMenu" parent="CanvasLayer" unique_id=1520903516 instance=ExtResource("12_3aekd")]

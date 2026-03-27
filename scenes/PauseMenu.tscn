@@ -1,0 +1,62 @@
+[gd_scene format=3 uid="uid://iihxrlg56kba"]
+
+[ext_resource type="Script" uid="uid://cqvri6m0vx2o4" path="res://scenes/PauseMenu.gd" id="1_komsw"]
+[ext_resource type="FontFile" uid="uid://cnksdtv3hcmpe" path="res://assets/GUI/CookieCrisp-L36ly.ttf" id="1_xdvgc"]
+[ext_resource type="Script" uid="uid://qrcl4x00r4ov" path="res://scripts/LinkButton.gd" id="2_s1utn"]
+
+[node name="PauseMenu" type="ColorRect" unique_id=1520903516]
+offset_left = 464.0
+offset_top = 181.0
+offset_right = 842.0
+offset_bottom = 493.0
+color = Color(1, 0.7137255, 1, 1)
+script = ExtResource("1_komsw")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=810832082]
+layout_mode = 0
+offset_right = 378.0
+offset_bottom = 309.0
+theme_override_constants/separation = 20
+alignment = 1
+
+[node name="Paused" type="Label" parent="VBoxContainer" unique_id=1287770357]
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("1_xdvgc")
+theme_override_font_sizes/font_size = 60
+text = "PAUSED"
+
+[node name="Continue" type="LinkButton" parent="VBoxContainer" unique_id=1239395683]
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_colors/font_color = Color(0.9279585, 0, 0.26747406, 1)
+theme_override_colors/font_pressed_color = Color(1, 0, 0, 1)
+theme_override_fonts/font = ExtResource("1_xdvgc")
+theme_override_font_sizes/font_size = 30
+text = "Continue"
+underline = 1
+
+[node name="Restart" type="LinkButton" parent="VBoxContainer" unique_id=1781886458]
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_colors/font_color = Color(0.9999997, 0.02719041, 0.4365377, 1)
+theme_override_fonts/font = ExtResource("1_xdvgc")
+theme_override_font_sizes/font_size = 30
+text = "Restart"
+underline = 1
+
+[node name="MainMenu" type="LinkButton" parent="VBoxContainer" unique_id=273862011]
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_colors/font_color = Color(0.9999997, 0.02719041, 0.4365377, 1)
+theme_override_fonts/font = ExtResource("1_xdvgc")
+theme_override_font_sizes/font_size = 30
+text = "Go to Main Menu"
+underline = 1
+script = ExtResource("2_s1utn")
+scene_to_load = "MainMenu"
+
+[connection signal="pressed" from="VBoxContainer/Continue" to="." method="_on_continue_pressed"]
+[connection signal="pressed" from="VBoxContainer/Restart" to="." method="_on_restart_pressed"]
+[connection signal="pressed" from="VBoxContainer/MainMenu" to="VBoxContainer/MainMenu" method="_on_pressed"]
