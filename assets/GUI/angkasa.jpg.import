@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://chgqimvh7rdh6"
-path="res://.godot/imported/ui.png-3ff5789afb39a2ce4470654bc9c5b336.ctex"
+uid="uid://n0u5d2lmjvyr"
+path="res://.godot/imported/angkasa.jpg-cee9cba0e98d1e404812ae886b277f77.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/ui.png"
-dest_files=["res://.godot/imported/ui.png-3ff5789afb39a2ce4470654bc9c5b336.ctex"]
+source_file="res://assets/GUI/angkasa.jpg"
+dest_files=["res://.godot/imported/angkasa.jpg-cee9cba0e98d1e404812ae886b277f77.ctex"]
 
 [params]
 

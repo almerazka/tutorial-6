@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dfvmua48j0n3g"
-path="res://.godot/imported/grass.jpg-0ba16f44b526d55533634fdbc2c9d424.ctex"
+uid="uid://d4aakx8yi20ni"
+path="res://.godot/imported/mount.jpg-8f9af9ac7f50532655e2cc4c9ccff912.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/grass.jpg"
-dest_files=["res://.godot/imported/grass.jpg-0ba16f44b526d55533634fdbc2c9d424.ctex"]
+source_file="res://assets/GUI/mount.jpg"
+dest_files=["res://.godot/imported/mount.jpg-8f9af9ac7f50532655e2cc4c9ccff912.ctex"]
 
 [params]
 

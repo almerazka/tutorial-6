@@ -1,15 +1,17 @@
 [gd_scene format=4 uid="uid://dyg3yqhjwuwxo"]
 
-[ext_resource type="Texture2D" uid="uid://d4aakx8yi20ni" path="res://assets/mount.jpg" id="1_xpq2v"]
+[ext_resource type="Texture2D" uid="uid://d4aakx8yi20ni" path="res://assets/GUI/mount.jpg" id="1_xpq2v"]
 [ext_resource type="PackedScene" uid="uid://bc2fujtl13g10" path="res://scenes/Player.tscn" id="2_0jmjk"]
 [ext_resource type="Texture2D" uid="uid://cluh2ekc38ktx" path="res://assets/kenney_platformerpack/Spritesheets/spritesheet_gr_dirt.png" id="3_v8268"]
 [ext_resource type="Texture2D" uid="uid://76hi8rt1miuo" path="res://assets/kenney_platformerpack/Spritesheets/spritesheet_gr_grass.png" id="4_rcugv"]
 [ext_resource type="Texture2D" uid="uid://b7rncqp0d3w6n" path="res://assets/kenney_platformerpack/PNG/Items/flagBlue1.png" id="5_0jmjk"]
-[ext_resource type="PackedScene" uid="uid://bwi02ya4sggfg" path="res://scenes/TriggerArea.tscn" id="6_khw7m"]
-[ext_resource type="Script" uid="uid://bm4rfm2jkrx0n" path="res://scenes/Spawner.gd" id="7_wd6ad"]
+[ext_resource type="PackedScene" uid="uid://bwi02ya4sggfg" path="res://scenes/ResetArea.tscn" id="6_khw7m"]
+[ext_resource type="Script" uid="uid://bm4rfm2jkrx0n" path="res://scripts/Spawner.gd" id="7_wd6ad"]
 [ext_resource type="PackedScene" uid="uid://cra4y50gffknn" path="res://scenes/Fireball.tscn" id="8_xpq2v"]
 [ext_resource type="Texture2D" uid="uid://c18n2ocefhaci" path="res://assets/kenney_platformerpack/PNG/Tiles/lavaTop_high.png" id="9_0jmjk"]
 [ext_resource type="PackedScene" uid="uid://cldk2bf7e0v8m" path="res://scenes/Enemy.tscn" id="10_v8268"]
+[ext_resource type="PackedScene" uid="uid://751ou282p0pr" path="res://scenes/LifeCounter.tscn" id="11_rcugv"]
+[ext_resource type="PackedScene" uid="uid://iihxrlg56kba" path="res://scenes/ButtonMenu.tscn" id="12_3aekd"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_bwv4p"]
 texture = ExtResource("3_v8268")
@@ -125,11 +127,12 @@ texture = ExtResource("5_0jmjk")
 [node name="WinArea" parent="Sprite2D" unique_id=995070546 instance=ExtResource("6_khw7m")]
 position = Vector2(-18.597076, 8.636777)
 scale = Vector2(8, 8)
-sceneName = "WinScreen"
+sceneName = "WinScreen2"
+is_win_area = true
 
 [node name="ResetArea" parent="." unique_id=522431480 instance=ExtResource("6_khw7m")]
-position = Vector2(371.00003, 769)
-scale = Vector2(99.675224, 6.1753845)
+position = Vector2(431.99997, 828)
+scale = Vector2(200, 12.39)
 sceneName = "Level2"
 
 [node name="Spawner" type="Node2D" parent="." unique_id=876977743]
@@ -166,3 +169,17 @@ position = Vector2(-85, 154)
 position = Vector2(64, 696)
 scale = Vector2(1.0625141, 0.14843702)
 texture = ExtResource("9_0jmjk")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1457176894]
+
+[node name="LifeCounter" parent="CanvasLayer" unique_id=1704959019 instance=ExtResource("11_rcugv")]
+offset_left = 12.0
+offset_top = 8.0
+offset_right = 52.0
+offset_bottom = 62.0
+
+[node name="ButtonMenu" parent="CanvasLayer" unique_id=1520903516 instance=ExtResource("12_3aekd")]
+offset_left = 1043.0
+offset_top = 17.0
+offset_right = 1262.0
+offset_bottom = 62.0

@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://cra4y50gffknn"]
 
 [ext_resource type="Texture2D" uid="uid://cp08l23yievm7" path="res://assets/kenney_platformerpack/PNG/Particles/fireball.png" id="1_3fq67"]
-[ext_resource type="Script" uid="uid://ddnff7dgl3xi4" path="res://scenes/FallingObject.gd" id="2_3fq67"]
+[ext_resource type="Script" uid="uid://ddnff7dgl3xi4" path="res://scripts/FallingObject.gd" id="2_3fq67"]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_7pwsf"]
 radius = 37.0

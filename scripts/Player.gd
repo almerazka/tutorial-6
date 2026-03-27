@@ -7,7 +7,9 @@ extends CharacterBody2D
 
 var jump_count = 0
 
-
+func _ready():
+	Global.spawn_position = global_position
+	
 func get_input():
 	velocity.x = 0
 
@@ -36,7 +38,6 @@ func _physics_process(delta):
 	
 	check_enemy_stomp()
 
-
 func check_enemy_stomp():
 
 	for i in get_slide_collision_count():
@@ -52,6 +53,10 @@ func check_enemy_stomp():
 				body.die()
 				velocity.y = -450
 
+func respawn():
+	global_position = Global.spawn_position
+	velocity = Vector2.ZERO
+	
 func _process(_delta):
 
 	if not is_on_floor():

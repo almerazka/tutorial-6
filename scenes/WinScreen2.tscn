@@ -1,0 +1,49 @@
+[gd_scene format=3 uid="uid://bqoi4c1gwp5x3"]
+
+[ext_resource type="Texture2D" uid="uid://n0u5d2lmjvyr" path="res://assets/GUI/angkasa.jpg" id="1_73cls"]
+[ext_resource type="Texture2D" uid="uid://dhqc1oxtia0lu" path="res://assets/GUI/star.png" id="2_rq4lp"]
+[ext_resource type="FontFile" uid="uid://cnksdtv3hcmpe" path="res://assets/GUI/CookieCrisp-L36ly.ttf" id="3_xs1h7"]
+[ext_resource type="Script" uid="uid://qrcl4x00r4ov" path="res://scripts/LinkButton.gd" id="4_lhuem"]
+
+[node name="WinScreen2" type="TextureRect" unique_id=1012243190]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_73cls")
+expand_mode = 2
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=267693798]
+layout_mode = 0
+offset_left = 412.0
+offset_top = 154.0
+offset_right = 863.0
+offset_bottom = 546.0
+color = Color(1, 0.8666667, 1, 1)
+
+[node name="Main Menu" type="LinkButton" parent="ColorRect" unique_id=2102894405]
+layout_mode = 0
+offset_left = 98.0
+offset_top = 252.0
+offset_right = 360.0
+offset_bottom = 306.0
+size_flags_horizontal = 4
+theme_override_colors/font_color = Color(1, 0.4147744, 0.5567985, 1)
+theme_override_fonts/font = ExtResource("3_xs1h7")
+theme_override_font_sizes/font_size = 40
+text = "Go to Main Menu"
+underline = 1
+script = ExtResource("4_lhuem")
+scene_to_load = "MainMenu"
+
+[node name="Star" type="TextureRect" parent="ColorRect" unique_id=1352574846]
+layout_mode = 0
+offset_left = 111.0
+offset_top = 62.0
+offset_right = 344.0
+offset_bottom = 220.0
+texture = ExtResource("2_rq4lp")
+expand_mode = 1
+
+[connection signal="pressed" from="ColorRect/Main Menu" to="ColorRect/Main Menu" method="_on_pressed"]

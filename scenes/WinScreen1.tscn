@@ -1,0 +1,65 @@
+[gd_scene format=3 uid="uid://d0aejqki4ruu1"]
+
+[ext_resource type="Texture2D" uid="uid://n0u5d2lmjvyr" path="res://assets/GUI/angkasa.jpg" id="1_8wi31"]
+[ext_resource type="Texture2D" uid="uid://dhqc1oxtia0lu" path="res://assets/GUI/star.png" id="2_bmmef"]
+[ext_resource type="FontFile" uid="uid://cnksdtv3hcmpe" path="res://assets/GUI/CookieCrisp-L36ly.ttf" id="3_04x3p"]
+[ext_resource type="Script" uid="uid://qrcl4x00r4ov" path="res://scripts/LinkButton.gd" id="4_3k107"]
+
+[node name="WinScreen1" type="TextureRect" unique_id=1012243190]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_8wi31")
+expand_mode = 2
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=267693798]
+layout_mode = 0
+offset_left = 412.0
+offset_top = 154.0
+offset_right = 863.0
+offset_bottom = 546.0
+color = Color(1, 0.8666667, 1, 1)
+
+[node name="Star" type="TextureRect" parent="ColorRect" unique_id=1352574846]
+layout_mode = 0
+offset_left = 113.0
+offset_top = 18.0
+offset_right = 346.0
+offset_bottom = 176.0
+texture = ExtResource("2_bmmef")
+expand_mode = 1
+
+[node name="VBoxContainer" type="VBoxContainer" parent="ColorRect" unique_id=752243764]
+layout_mode = 0
+offset_left = 100.0
+offset_top = 208.0
+offset_right = 361.0
+offset_bottom = 341.0
+theme_override_constants/separation = 10
+
+[node name="Next Level" type="LinkButton" parent="ColorRect/VBoxContainer" unique_id=1524223577]
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_colors/font_color = Color(1, 0.4147744, 0.5567985, 1)
+theme_override_fonts/font = ExtResource("3_04x3p")
+theme_override_font_sizes/font_size = 40
+text = "Next Level"
+underline = 1
+script = ExtResource("4_3k107")
+scene_to_load = "Level2"
+
+[node name="Main Menu" type="LinkButton" parent="ColorRect/VBoxContainer" unique_id=2102894405]
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_colors/font_color = Color(1, 0.4147744, 0.5567985, 1)
+theme_override_fonts/font = ExtResource("3_04x3p")
+theme_override_font_sizes/font_size = 40
+text = "Go to Main Menu"
+underline = 1
+script = ExtResource("4_3k107")
+scene_to_load = "MainMenu"
+
+[connection signal="pressed" from="ColorRect/VBoxContainer/Next Level" to="ColorRect/VBoxContainer/Next Level" method="_on_pressed"]
+[connection signal="pressed" from="ColorRect/VBoxContainer/Main Menu" to="ColorRect/VBoxContainer/Main Menu" method="_on_pressed"]

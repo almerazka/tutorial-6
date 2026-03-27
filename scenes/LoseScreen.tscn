@@ -1,21 +1,31 @@
-[gd_scene format=3 uid="uid://g1b35y8xj8vv"]
+[gd_scene format=3 uid="uid://drvwx5mqiewa1"]
 
-[ext_resource type="Texture2D" uid="uid://dagbiy7cj4fup" path="res://assets/died.jpg" id="1_5ma5d"]
-[ext_resource type="Script" uid="uid://fpbhmhpon1qn" path="res://scenes/LoseScreen.gd" id="2_x3j6d"]
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_5te3b"]
+load_path = "res://.godot/imported/died.jpg-5c826edb4b983db46721a87702e118c8.ctex"
+
+[sub_resource type="GDScript" id="GDScript_5ma5d"]
+script/source = "extends Button
+
+@export var sceneName: String = \"Level1\"
+
+func _on_pressed():
+	Global.lives = 3
+	get_tree().change_scene_to_file(str(\"res://scenes/\" + sceneName + \".tscn\"))
+"
 
 [node name="LoseScreen" type="Node2D" unique_id=602237857]
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1485428483]
 position = Vector2(636.5, 354.25003)
 scale = Vector2(2.7847826, 3.3093026)
-texture = ExtResource("1_5ma5d")
+texture = SubResource("CompressedTexture2D_5te3b")
 
-[node name="Button" type="Button" parent="." unique_id=1983175438]
+[node name="PlayAgain" type="Button" parent="." unique_id=1983175438]
 offset_left = 212.0
 offset_top = 562.0
 offset_right = 507.0
 offset_bottom = 637.0
 text = "PLAY AGAIN!"
-script = ExtResource("2_x3j6d")
+script = SubResource("GDScript_5ma5d")
 
-[connection signal="pressed" from="Button" to="Button" method="_on_pressed"]
+[connection signal="pressed" from="PlayAgain" to="PlayAgain" method="_on_pressed"]

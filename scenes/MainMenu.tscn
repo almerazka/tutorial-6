@@ -1,0 +1,79 @@
+[gd_scene format=3 uid="uid://bjrgilkw6m3gd"]
+
+[ext_resource type="Texture2D" uid="uid://n0u5d2lmjvyr" path="res://assets/GUI/angkasa.jpg" id="1_2wh52"]
+[ext_resource type="FontFile" uid="uid://cnksdtv3hcmpe" path="res://assets/GUI/CookieCrisp-L36ly.ttf" id="2_ow34m"]
+[ext_resource type="Texture2D" uid="uid://dhsqj8dybb7fq" path="res://assets/kenney_platformerpack/Spritesheets/spritesheet_alien.png" id="3_l72w3"]
+[ext_resource type="Script" uid="uid://qrcl4x00r4ov" path="res://scripts/LinkButton.gd" id="3_ow34m"]
+[ext_resource type="Script" uid="uid://rsqabj5rgwg4" path="res://scripts/Exit.gd" id="4_l72w3"]
+
+[node name="MainMenu" type="MarginContainer" unique_id=960026364]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=1156709019]
+layout_mode = 2
+texture = ExtResource("1_2wh52")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="." unique_id=1546927236]
+layout_mode = 2
+theme_override_constants/separation = 20
+alignment = 1
+
+[node name="VBoxContainer" type="VBoxContainer" parent="HBoxContainer" unique_id=1012194882]
+layout_mode = 2
+size_flags_vertical = 4
+theme_override_constants/separation = 120
+alignment = 1
+
+[node name="Label" type="Label" parent="HBoxContainer/VBoxContainer" unique_id=10389128]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_ow34m")
+theme_override_font_sizes/font_size = 80
+text = "Run, Little Alien!"
+
+[node name="VBoxContainer" type="VBoxContainer" parent="HBoxContainer/VBoxContainer" unique_id=1019709706]
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_constants/separation = 20
+alignment = 1
+
+[node name="NewGame" type="LinkButton" parent="HBoxContainer/VBoxContainer/VBoxContainer" unique_id=1866121959]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.7956235, 0.87036645, 1)
+theme_override_fonts/font = ExtResource("2_ow34m")
+theme_override_font_sizes/font_size = 60
+text = "NEW GAME"
+script = ExtResource("3_ow34m")
+scene_to_load = "Level1"
+
+[node name="StageSelect" type="LinkButton" parent="HBoxContainer/VBoxContainer/VBoxContainer" unique_id=1607115349]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.68009275, 0.83876413, 1)
+theme_override_fonts/font = ExtResource("2_ow34m")
+theme_override_font_sizes/font_size = 60
+text = "STAGE SELECT"
+script = ExtResource("3_ow34m")
+scene_to_load = "StageSelect"
+
+[node name="Exit" type="LinkButton" parent="HBoxContainer/VBoxContainer/VBoxContainer" unique_id=899589523]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.9999996, 0.60984796, 0.6537333, 1)
+theme_override_fonts/font = ExtResource("2_ow34m")
+theme_override_font_sizes/font_size = 60
+text = "EXIT"
+script = ExtResource("4_l72w3")
+
+[node name="CenterContainer" type="CenterContainer" parent="HBoxContainer" unique_id=170747490]
+layout_mode = 2
+
+[node name="TextureRect" type="TextureRect" parent="HBoxContainer/CenterContainer" unique_id=1311908235]
+layout_mode = 2
+texture = ExtResource("3_l72w3")
+stretch_mode = 5
+
+[connection signal="pressed" from="HBoxContainer/VBoxContainer/VBoxContainer/NewGame" to="HBoxContainer/VBoxContainer/VBoxContainer/NewGame" method="_on_pressed"]
+[connection signal="pressed" from="HBoxContainer/VBoxContainer/VBoxContainer/StageSelect" to="HBoxContainer/VBoxContainer/VBoxContainer/StageSelect" method="_on_pressed"]
+[connection signal="pressed" from="HBoxContainer/VBoxContainer/VBoxContainer/Exit" to="HBoxContainer/VBoxContainer/VBoxContainer/Exit" method="_on_pressed"]

@@ -34,7 +34,7 @@ func turn():
 	$RayCast2D.position.x *= -1
 
 func update_flip():
-	$AnimatedSprite2D.flip_h = direction > 0
+	$Slime.flip_h = direction > 0
 
 func check_player_stomp():
 	for i in get_slide_collision_count():
@@ -51,6 +51,6 @@ func check_player_stomp():
 func die():
 	is_dead = true
 	velocity = Vector2.ZERO
-	$AnimatedSprite2D.play("Dead")
-	await $AnimatedSprite2D.animation_finished
+	$Slime.play("Dead")
+	await $Slime.animation_finished
 	queue_free()

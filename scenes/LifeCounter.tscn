@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://751ou282p0pr"]
+
+[ext_resource type="Script" uid="uid://c7qeng8fqer7x" path="res://scripts/Label.gd" id="1_wysaa"]
+[ext_resource type="FontFile" uid="uid://cnksdtv3hcmpe" path="res://assets/GUI/CookieCrisp-L36ly.ttf" id="1_ybyj6"]
+
+[node name="LifeCounter" type="MarginContainer" unique_id=1704959019]
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Label" type="Label" parent="." unique_id=1637115027]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("1_ybyj6")
+theme_override_font_sizes/font_size = 40
+script = ExtResource("1_wysaa")

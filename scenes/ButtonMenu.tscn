@@ -1,0 +1,25 @@
+[gd_scene format=3 uid="uid://iihxrlg56kba"]
+
+[ext_resource type="FontFile" uid="uid://cnksdtv3hcmpe" path="res://assets/GUI/CookieCrisp-L36ly.ttf" id="1_xdvgc"]
+[ext_resource type="Script" uid="uid://qrcl4x00r4ov" path="res://scripts/LinkButton.gd" id="2_s1utn"]
+
+[node name="ButtonMenu" type="ColorRect" unique_id=1520903516]
+offset_right = 219.0
+offset_bottom = 45.0
+color = Color(1, 0.7137255, 1, 1)
+
+[node name="LinkButton" type="LinkButton" parent="." unique_id=1239395683]
+layout_mode = 0
+offset_left = 11.0
+offset_top = 2.0
+offset_right = 71.0
+offset_bottom = 43.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("1_xdvgc")
+theme_override_font_sizes/font_size = 30
+text = "Go to Main Menu"
+underline = 1
+script = ExtResource("2_s1utn")
+scene_to_load = "MainMenu"
+
+[connection signal="pressed" from="LinkButton" to="LinkButton" method="_on_pressed"]
